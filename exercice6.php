@@ -1,6 +1,6 @@
 <?php
-function carre(float $nombre): float {
-    return $nombre * $nombre;
+function carre(float $lenght, float $width): float {
+    return $lenght * $width;
 }
 ?>
 <!DOCTYPE html>
@@ -11,7 +11,7 @@ function carre(float $nombre): float {
     <title>Exercice 6</title>
 </head>
 <body>
-    <p>Chambre : <?= carre(3) ?>m²</p>
-    <p>Salon : <?= carre(5) ?>m²</p>
+    <p>Chambre : <?= carre(3, 3) ?>m²</p>
+    <p>Salon : <?= carre(5, 4) ?>m²</p>
 </body>
 </html>
