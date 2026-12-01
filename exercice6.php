@@ -1,5 +1,5 @@
 <?php
-function carre(float $lenght, float $width): float {
+function calculeSurface(float $lenght, float $width): float {
     return $lenght * $width;
 }
 ?>
@@ -11,7 +11,7 @@ function carre(float $lenght, float $width): float {
     <title>Exercice 6</title>
 </head>
 <body>
-    <p>Chambre : <?= carre(3, 3) ?>m²</p>
-    <p>Salon : <?= carre(5, 4) ?>m²</p>
+    <p>Chambre : <?= calculeSurface(3, 3) ?>m²</p>
+    <p>Salon : <?= calculeSurface(5, 4) ?>m²</p>
 </body>
 </html>
